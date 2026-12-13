@@ -40,7 +40,7 @@ The **global subscription & recurring billing market** is estimated at **$15–2
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[Lago](https://github.com/getlago/lago)** | [![GitHub Repo stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers) | AGPL-3.0 | Open Source Metering & Usage-Based Billing API. Consumption tracking, subscription management, pricing iterations, payment orchestration & revenue analytics. 10k+ stars, production-ready. |
 | **[OpenMeter](https://github.com/openmeterio/openmeter)** | [![GitHub Repo stars](https://img.shields.io/github/stars/openmeterio/openmeter?style=social&color=white)](https://github.com/openmeterio/openmeter/stargazers) | Apache-2.0 | Real-time metering & billing engine for AI, agentic & DevTool monetization. CloudEvents ingestion, flexible aggregations (SUM/COUNT/AVG), tiered/flat pricing, usage limits, prepaid credits, customer portal, LLM cost tracking. PostgreSQL + ClickHouse + Kafka. |
@@ -49,7 +49,7 @@ The **global subscription & recurring billing market** is estimated at **$15–2
 | **[Member-console](https://git.coopcloud.tech/wiki-cafe/member-console)** | [![GitHub Repo stars](https://img.shields.io/github/stars/wiki-cafe/member-console?style=social&color=white)](https://git.coopcloud.tech/wiki-cafe/member-console/stargazers) | AGPL-3.0 | Self-hosted membership & billing console mirroring Stripe (products, prices, customers, subscriptions via webhooks). Adds OIDC identity, entitlement resolution, plan ladders, Discourse/FedWiki integrations. **Pre-production**. |
 | **[GetPaid](https://github.com/getpaidhqco/getpaidhq)** | [![GitHub Repo stars](https://img.shields.io/github/stars/getpaidhqco/getpaidhq?style=social&color=white)](https://github.com/getpaidhqco/getpaidhq/stargazers) | MIT | Go-based billing & subscription management with dunning, metering, payments, PostgreSQL, React dashboard. Early stage. |
 
-> **Sorting**: Table sorted by **GitHub Stars (descending)** — most popular first.  
+> **Sorting**: Table sorted by **GitHub_Stars (descending)** — most popular first.  
 > **Badge style**: `style=social` + `color=white` — badges link directly to each repo's stargazers page.
 
 ### Additional Strong Open-Source Options 💡
