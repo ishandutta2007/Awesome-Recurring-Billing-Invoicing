@@ -51,7 +51,7 @@
   </g>
   
   <!-- Floating particles (animated circles) -->
-  <g filter="url(#blur)">
+  <g>
     <circle cx="100" cy="80" r="3" fill="url(#particleGlow)">
       <animate attributeName="cy" values="80;60;80" dur="4s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/>
@@ -128,7 +128,7 @@
   <g style="font-family: 'Segoe UI', 'Inter', system-ui, sans-serif;">
     <!-- Title -->
     <text x="600" y="130" text-anchor="middle" font-size="52" font-weight="800" fill="url(#titleGradient)" letter-spacing="-1px">
-      Awesome Recurring Billing & Invoicing
+      Awesome Recurring Billing &amp; Invoicing
     </text>
     
     <!-- Subtitle -->
